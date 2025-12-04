@@ -1,0 +1,14 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/FullPage",
+    "pages/LeftHalfPage",
+    "pages/RightHalfPage",
+    "pages/TopHalfPage",
+    "pages/BottomHalfPage",
+    "pages/TopLeftQuarterPage",
+    "pages/TopRightQuarterPage",
+    "pages/BottomLeftQuarterPage",
+    "pages/BottomRightQuarterPage"
+  ]
+}
